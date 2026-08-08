@@ -1,0 +1,471 @@
+{
+  "brand": "Diário de Bordo",
+  "common": {
+    "search": "Buscar",
+    "noResults": "Nenhum resultado",
+    "previous": "Anterior",
+    "next": "Avançar",
+    "back": "Voltar",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "confirm": "Confirmar",
+    "edit": "Editar",
+    "remove": "Remover",
+    "add": "Adicionar",
+    "all": "Todos",
+    "theme": "Tema",
+    "loading": "Carregando",
+    "actions": "Ações",
+    "status": "Status",
+    "viewAll": "Ver tudo",
+    "optional": "opcional"
+  },
+  "nav": {
+    "archive": "Arquivo",
+    "about": "Sobre",
+    "contact": "Contato",
+    "login": "Entrar",
+    "dashboard": "Painel",
+    "searchPlaceholder": "Buscar no site"
+  },
+  "appNav": {
+    "editorial": "Redação",
+    "library": "Biblioteca",
+    "settingsSection": "Conta",
+    "dashboard": "Visão geral",
+    "posts": "Posts",
+    "comments": "Comentários",
+    "categories": "Categorias",
+    "media": "Mídia",
+    "authors": "Autores",
+    "settings": "Configurações",
+    "notifications": "Notificações",
+    "collapse": "Recolher menu",
+    "logout": "Sair",
+    "proTitle": "Fila da redação",
+    "proDesc": "Rascunhos e agendados",
+    "openPosts": "Abrir posts"
+  },
+  "notifications": {
+    "newComment": "Novo comentário de {name}",
+    "postPublished": "Post publicado: {name}",
+    "scheduled": "Agendado para amanhã: {name}"
+  },
+  "auth": {
+    "loginTitle": "Entrar no CMS",
+    "loginSubtitle": "Acesse os posts, os comentários e a biblioteca de mídia.",
+    "registerTitle": "Criar conta",
+    "registerSubtitle": "Comece a publicar na sua própria publicação.",
+    "email": "E-mail",
+    "password": "Senha",
+    "name": "Nome",
+    "publication": "Publicação",
+    "remember": "Manter conectado",
+    "forgot": "Esqueci a senha",
+    "loginCta": "Entrar",
+    "registerCta": "Criar conta",
+    "loggingIn": "Entrando…",
+    "noAccount": "Ainda não tem conta?",
+    "hasAccount": "Já tem conta?",
+    "loginLink": "Entrar",
+    "loginError": "Informe e-mail e senha.",
+    "loginSuccess": "Bem-vindo de volta",
+    "registerSuccess": "Conta criada",
+    "demoTitle": "Conta de demonstração",
+    "demoHint": "Autenticação fictícia: qualquer e-mail e senha entram.",
+    "terms": "Aceito os termos de uso e a política de privacidade."
+  },
+  "validation": {
+    "required": "Campo obrigatório",
+    "email": "E-mail inválido",
+    "min": "Escreva pelo menos {count} caracteres"
+  },
+  "postStatuses": {
+    "rascunho": "Rascunho",
+    "agendado": "Agendado",
+    "publicado": "Publicado"
+  },
+  "commentStatuses": {
+    "pendente": "Pendente",
+    "aprovado": "Aprovado",
+    "recusado": "Recusado",
+    "spam": "Spam"
+  },
+  "post": {
+    "readingTime": "{count} min de leitura",
+    "share": "Copiar link",
+    "linkCopied": "Link copiado",
+    "writtenBy": "Escrito por",
+    "related": "Leia também",
+    "notFoundTitle": "Post não encontrado",
+    "notFoundDesc": "Esse texto pode ter sido despublicado ou o endereço está errado.",
+    "backHome": "Voltar para a home"
+  },
+  "home": {
+    "readPost": "Ler o post",
+    "latest": "Últimos textos",
+    "mostRead": "Mais lidos",
+    "tags": "Assuntos",
+    "seeArchive": "Ver o arquivo completo",
+    "postCount": "{count} textos",
+    "views": "{formatted} leituras"
+  },
+  "newsletter": {
+    "title": "Receba os textos por e-mail",
+    "subtitle": "Um envio por semana, sem promoção. Já somos {formatted} pessoas.",
+    "placeholder": "seu{'@'}email.com",
+    "cta": "Assinar",
+    "success": "Pronto, você está na lista"
+  },
+  "category": {
+    "eyebrow": "Categoria",
+    "notFoundTitle": "Categoria não encontrada",
+    "notFoundDesc": "Essa categoria não existe ou foi renomeada.",
+    "emptyTitle": "Nada publicado aqui ainda",
+    "emptyDesc": "Assim que sair o primeiro texto, ele aparece nesta página."
+  },
+  "author": {
+    "posts": "Textos publicados",
+    "team": "Resto da redação",
+    "notFoundTitle": "Autor não encontrado",
+    "notFoundDesc": "Essa pessoa não faz parte da redação.",
+    "emptyTitle": "Nenhum texto publicado",
+    "emptyDesc": "Este autor ainda não publicou nada."
+  },
+  "search": {
+    "title": "Busca",
+    "placeholder": "Busque por título, trecho ou assunto",
+    "suggestions": "Assuntos mais buscados",
+    "count": "{count} resultados para “{term}”",
+    "emptyTitle": "Nada encontrado",
+    "emptyDesc": "Tente outro termo ou navegue pelas categorias."
+  },
+  "archive": {
+    "title": "Arquivo",
+    "subtitle": "Todos os {count} textos publicados, do mais recente ao mais antigo.",
+    "filterByTag": "Filtrar por assunto",
+    "emptyTitle": "Nada com esse assunto",
+    "emptyDesc": "Escolha outro assunto ou volte para todos."
+  },
+  "about": {
+    "eyebrow": "Sobre",
+    "title": "Uma publicação sobre como o software é feito de verdade",
+    "p1": "O Diário de Bordo existe desde 2019 para contar o que acontece entre a decisão técnica e o resultado: o que foi tentado, o que quebrou e o que ficou. Nada de anúncio de lançamento reescrito.",
+    "p2": "Somos quatro pessoas na redação, sem publieditorial e sem post patrocinado. A publicação se sustenta por assinatura voluntária de leitores.",
+    "stats": {
+      "posts": "Textos publicados",
+      "views": "Leituras acumuladas",
+      "subscribers": "Assinantes da newsletter",
+      "authors": "Pessoas na redação"
+    },
+    "principlesTitle": "Como apuramos",
+    "principles": {
+      "p1": {
+        "title": "Fonte primária",
+        "desc": "Falamos com quem esteve na decisão, não com quem leu sobre ela."
+      },
+      "p2": {
+        "title": "Número verificado",
+        "desc": "Todo dado publicado tem origem citada e data de medição."
+      },
+      "p3": {
+        "title": "Correção visível",
+        "desc": "Erro corrigido aparece no fim do texto, com data e o que mudou."
+      },
+      "p4": {
+        "title": "Sem patrocínio de pauta",
+        "desc": "Quem anuncia não influencia o que é publicado."
+      }
+    },
+    "teamTitle": "A redação",
+    "pitchTitle": "Quer sugerir uma pauta?",
+    "pitchDesc": "Aceitamos sugestão de pauta e de coluna. Conte o caso, com o que aconteceu e o que dá para comprovar.",
+    "pitchCta": "Enviar sugestão"
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Fale com a redação",
+    "subtitle": "Respondemos em até dois dias úteis. Para correções, use o e-mail da redação.",
+    "channels": {
+      "newsroom": "Redação",
+      "press": "Imprensa",
+      "ads": "Parcerias",
+      "hours": "Atendimento"
+    },
+    "subjects": {
+      "pauta": "Sugestão de pauta",
+      "correcao": "Correção de texto",
+      "parceria": "Parceria",
+      "outro": "Outro assunto"
+    },
+    "form": {
+      "name": "Nome",
+      "email": "E-mail",
+      "subject": "Assunto",
+      "subjectPlaceholder": "Selecione",
+      "message": "Mensagem",
+      "messagePlaceholder": "Conte o caso com o máximo de detalhe possível.",
+      "submit": "Enviar mensagem"
+    },
+    "success": "Mensagem enviada. Obrigado.",
+    "correctionsTitle": "Política de correção",
+    "correctionsDesc": "Corrigimos qualquer erro factual e registramos a mudança no fim do texto, com data."
+  },
+  "comments": {
+    "title": "Comentários ({count})",
+    "empty": "Nenhum comentário ainda. Seja a primeira pessoa a comentar.",
+    "leaveOne": "Deixe um comentário",
+    "replyingTo": "Respondendo a um comentário",
+    "reply": "Responder",
+    "cancelReply": "Cancelar resposta",
+    "name": "Seu nome",
+    "email": "Seu e-mail",
+    "placeholder": "Escreva seu comentário",
+    "send": "Enviar comentário",
+    "moderationNote": "Comentários passam por moderação antes de aparecer.",
+    "submitted": "Comentário enviado para moderação",
+    "adminTitle": "Comentários",
+    "adminSubtitle": "{count} aguardando moderação.",
+    "searchPlaceholder": "Buscar por autor, e-mail ou texto",
+    "onPost": "No post",
+    "isReply": "É uma resposta",
+    "approve": "Aprovar",
+    "reject": "Recusar",
+    "markSpam": "Marcar spam",
+    "approved": "Comentário aprovado",
+    "rejected": "Comentário recusado",
+    "markedSpam": "Comentário marcado como spam",
+    "removed": "Comentário removido",
+    "emptyAdminTitle": "Nada nesta fila",
+    "emptyAdminDesc": "Não há comentários com esse filtro."
+  },
+  "dashboard": {
+    "title": "Visão geral",
+    "subtitle": "Como a publicação está indo neste mês.",
+    "newPost": "Novo post",
+    "kpi": {
+      "views": "Leituras acumuladas",
+      "viewsHint": "Somatório de todos os textos",
+      "posts": "Publicados no mês",
+      "postsHint": "{count} rascunhos na fila",
+      "pending": "Comentários pendentes",
+      "pendingHint": "Aguardando moderação",
+      "subscribers": "Assinantes",
+      "subscribersHint": "Newsletter semanal"
+    },
+    "charts": {
+      "views": "Leituras por mês",
+      "viewsSeries": "Leituras",
+      "subscribers": "Assinantes por mês",
+      "subscribersSeries": "Assinantes",
+      "lastMonths": "Últimos {count} meses"
+    },
+    "mostRead": "Mais lidos",
+    "scheduled": "Agendados",
+    "noScheduled": "Nenhum post agendado.",
+    "moderation": "Fila de moderação",
+    "noPending": "Nenhum comentário aguardando."
+  },
+  "posts": {
+    "title": "Posts",
+    "subtitle": "Tudo que a redação escreveu, publicado ou não.",
+    "new": "Novo post",
+    "searchPlaceholder": "Buscar por título ou conteúdo",
+    "count": "{count} posts",
+    "allStatuses": "Todos os status",
+    "allCategories": "Todas as categorias",
+    "allAuthors": "Todos os autores",
+    "columns": {
+      "title": "Título",
+      "category": "Categoria",
+      "author": "Autor",
+      "date": "Data",
+      "views": "Leituras"
+    },
+    "togglePublish": "Publicar ou despublicar",
+    "toggleFeatured": "Marcar como destaque",
+    "published": "Post publicado",
+    "unpublished": "Post voltou para rascunho",
+    "featuredToggled": "Destaque atualizado",
+    "removed": "Post removido",
+    "emptyTitle": "Nenhum post",
+    "emptyDesc": "Ajuste os filtros ou escreva o primeiro texto."
+  },
+  "editor": {
+    "newTitle": "Novo post",
+    "editTitle": "Editar post",
+    "newSubtitle": "Ainda não publicado",
+    "untitled": "Post sem título",
+    "unsaved": "Não salvo",
+    "publish": "Publicar",
+    "saved": "Post salvo",
+    "created": "Post criado",
+    "readingEstimate": "Estimativa: {count} min de leitura",
+    "charCount": "{count} de {max} caracteres",
+    "serpPreview": "Como aparece no buscador",
+    "addBlock": "Adicionar bloco",
+    "addListItem": "Adicionar item",
+    "listItem": "Item da lista",
+    "imageUrl": "URL da imagem",
+    "imageCaption": "Legenda",
+    "headingText": "Texto do subtítulo",
+    "quoteSource": "Autoria da citação",
+    "moveUp": "Mover para cima",
+    "moveDown": "Mover para baixo",
+    "tabs": {
+      "content": "Conteúdo",
+      "settings": "Publicação",
+      "seo": "SEO",
+      "preview": "Prévia"
+    },
+    "blocks": {
+      "paragraph": "Parágrafo",
+      "heading": "Subtítulo",
+      "quote": "Citação",
+      "list": "Lista",
+      "image": "Imagem",
+      "code": "Código"
+    },
+    "placeholders": {
+      "paragraph": "Escreva o parágrafo",
+      "quote": "Escreva a citação",
+      "code": "Cole o código"
+    },
+    "fields": {
+      "title": "Título",
+      "titlePlaceholder": "Um título que diz o que aconteceu",
+      "slug": "Endereço (slug)",
+      "excerpt": "Resumo",
+      "excerptPlaceholder": "Duas linhas que fazem a pessoa querer ler.",
+      "body": "Corpo do texto",
+      "category": "Categoria",
+      "author": "Autor",
+      "cover": "Imagem de capa",
+      "tags": "Assuntos",
+      "tagsPlaceholder": "Digite e pressione Enter",
+      "status": "Status",
+      "publishedAt": "Data de publicação",
+      "featured": "Marcar como destaque na home",
+      "seoTitle": "Título para busca",
+      "seoDescription": "Descrição para busca",
+      "seoKeywords": "Palavras-chave"
+    }
+  },
+  "categories": {
+    "title": "Categorias",
+    "subtitle": "Como os textos ficam organizados no site.",
+    "new": "Nova categoria",
+    "newTitle": "Nova categoria",
+    "editTitle": "Editar categoria",
+    "created": "Categoria criada",
+    "updated": "Categoria atualizada",
+    "removed": "Categoria removida",
+    "cannotRemove": "Ainda há textos nessa categoria",
+    "form": {
+      "name": "Nome",
+      "description": "Descrição",
+      "color": "Cor"
+    }
+  },
+  "media": {
+    "title": "Biblioteca de mídia",
+    "subtitle": "Imagens, vídeos e arquivos usados nos textos.",
+    "upload": "Enviar arquivo",
+    "uploaded": "Arquivo enviado",
+    "copyUrl": "Copiar URL",
+    "copied": "URL copiada",
+    "removed": "Arquivo removido",
+    "searchPlaceholder": "Buscar pelo nome",
+    "emptyTitle": "Nada na biblioteca",
+    "emptyDesc": "Envie o primeiro arquivo para usar nos textos.",
+    "kinds": {
+      "image": "Imagens",
+      "video": "Vídeos",
+      "file": "Arquivos"
+    },
+    "fields": {
+      "name": "Nome",
+      "dimensions": "Dimensões",
+      "size": "Tamanho",
+      "uploadedAt": "Enviado em"
+    }
+  },
+  "authors": {
+    "title": "Autores",
+    "subtitle": "Quem escreve na publicação.",
+    "new": "Novo autor",
+    "newTitle": "Novo autor",
+    "editTitle": "Editar autor",
+    "created": "Autor criado",
+    "updated": "Autor atualizado",
+    "removed": "Autor removido",
+    "cannotRemove": "Este autor tem textos publicados",
+    "posts": "Textos",
+    "views": "Leituras",
+    "viewPublic": "Ver página pública",
+    "form": {
+      "name": "Nome",
+      "role": "Função",
+      "bio": "Bio",
+      "links": "Links",
+      "linksHint": "Um por linha, no formato Rótulo{'|'}URL"
+    }
+  },
+  "settings": {
+    "title": "Configurações",
+    "subtitle": "Ajuste seu perfil, a publicação e as preferências.",
+    "tabs": {
+      "profile": "Perfil",
+      "publication": "Publicação",
+      "notifications": "Notificações"
+    },
+    "profile": {
+      "title": "Dados do perfil",
+      "name": "Nome",
+      "email": "E-mail",
+      "role": "Função",
+      "saved": "Perfil atualizado"
+    },
+    "publication": {
+      "title": "Dados da publicação",
+      "name": "Nome da publicação",
+      "cnpj": "CNPJ",
+      "phone": "Telefone",
+      "address": "Endereço",
+      "saved": "Publicação atualizada"
+    },
+    "notifications": {
+      "title": "Notificações",
+      "newComment": "Avisar sobre novos comentários",
+      "newCommentDesc": "Receba um aviso quando alguém comentar em um texto.",
+      "scheduledPublished": "Post agendado publicado",
+      "scheduledPublishedDesc": "Aviso quando um agendamento entrar no ar.",
+      "weeklyReport": "Relatório semanal",
+      "weeklyReportDesc": "Um resumo de leituras e assinantes toda segunda."
+    },
+    "saved": "Preferência salva"
+  },
+  "landing": {
+    "footer": {
+      "tagline": "Uma publicação sobre como o software é feito de verdade. Sem publieditorial, sem post patrocinado.",
+      "rights": "Todos os direitos reservados.",
+      "docs": "Arquivo",
+      "help": "Ajuda",
+      "privacy": "Privacidade"
+    }
+  },
+  "cookie": {
+    "title": "Usamos cookies",
+    "desc": "Utilizamos cookies para melhorar sua experiência.",
+    "policy": "Política de privacidade",
+    "accept": "Aceitar",
+    "decline": "Recusar"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "desc": "A página que você procura não existe ou foi movida.",
+    "back": "Voltar ao painel",
+    "home": "Ir para o início"
+  }
+}

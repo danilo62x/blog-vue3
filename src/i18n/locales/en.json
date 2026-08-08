@@ -1,0 +1,471 @@
+{
+  "brand": "Logbook",
+  "common": {
+    "search": "Search",
+    "noResults": "No results",
+    "previous": "Previous",
+    "next": "Next",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "edit": "Edit",
+    "remove": "Remove",
+    "add": "Add",
+    "all": "All",
+    "theme": "Theme",
+    "loading": "Loading",
+    "actions": "Actions",
+    "status": "Status",
+    "viewAll": "View all",
+    "optional": "optional"
+  },
+  "nav": {
+    "archive": "Archive",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Sign in",
+    "dashboard": "Dashboard",
+    "searchPlaceholder": "Search the site"
+  },
+  "appNav": {
+    "editorial": "Newsroom",
+    "library": "Library",
+    "settingsSection": "Account",
+    "dashboard": "Overview",
+    "posts": "Posts",
+    "comments": "Comments",
+    "categories": "Categories",
+    "media": "Media",
+    "authors": "Authors",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "collapse": "Collapse menu",
+    "logout": "Sign out",
+    "proTitle": "Newsroom queue",
+    "proDesc": "Drafts and scheduled posts",
+    "openPosts": "Open posts"
+  },
+  "notifications": {
+    "newComment": "New comment from {name}",
+    "postPublished": "Post published: {name}",
+    "scheduled": "Scheduled for tomorrow: {name}"
+  },
+  "auth": {
+    "loginTitle": "Sign in to the CMS",
+    "loginSubtitle": "Access the posts, the comments and the media library.",
+    "registerTitle": "Create account",
+    "registerSubtitle": "Start publishing on your own site.",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "publication": "Publication",
+    "remember": "Keep me signed in",
+    "forgot": "Forgot password",
+    "loginCta": "Sign in",
+    "registerCta": "Create account",
+    "loggingIn": "Signing in…",
+    "noAccount": "No account yet?",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Sign in",
+    "loginError": "Enter an email and a password.",
+    "loginSuccess": "Welcome back",
+    "registerSuccess": "Account created",
+    "demoTitle": "Demo account",
+    "demoHint": "Mock authentication: any email and password will sign you in.",
+    "terms": "I accept the terms of use and the privacy policy."
+  },
+  "validation": {
+    "required": "Required field",
+    "email": "Invalid email",
+    "min": "Write at least {count} characters"
+  },
+  "postStatuses": {
+    "rascunho": "Draft",
+    "agendado": "Scheduled",
+    "publicado": "Published"
+  },
+  "commentStatuses": {
+    "pendente": "Pending",
+    "aprovado": "Approved",
+    "recusado": "Rejected",
+    "spam": "Spam"
+  },
+  "post": {
+    "readingTime": "{count} min read",
+    "share": "Copy link",
+    "linkCopied": "Link copied",
+    "writtenBy": "Written by",
+    "related": "Read next",
+    "notFoundTitle": "Post not found",
+    "notFoundDesc": "This piece may have been unpublished, or the address is wrong.",
+    "backHome": "Back to the homepage"
+  },
+  "home": {
+    "readPost": "Read the post",
+    "latest": "Latest pieces",
+    "mostRead": "Most read",
+    "tags": "Topics",
+    "seeArchive": "See the full archive",
+    "postCount": "{count} pieces",
+    "views": "{formatted} reads"
+  },
+  "newsletter": {
+    "title": "Get the pieces by email",
+    "subtitle": "One send a week, no promotions. {formatted} people already subscribe.",
+    "placeholder": "you{'@'}email.com",
+    "cta": "Subscribe",
+    "success": "Done, you are on the list"
+  },
+  "category": {
+    "eyebrow": "Category",
+    "notFoundTitle": "Category not found",
+    "notFoundDesc": "This category does not exist or was renamed.",
+    "emptyTitle": "Nothing published here yet",
+    "emptyDesc": "As soon as the first piece goes out, it shows up on this page."
+  },
+  "author": {
+    "posts": "Published pieces",
+    "team": "Rest of the newsroom",
+    "notFoundTitle": "Author not found",
+    "notFoundDesc": "This person is not part of the newsroom.",
+    "emptyTitle": "No published pieces",
+    "emptyDesc": "This author has not published anything yet."
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search by title, excerpt or topic",
+    "suggestions": "Most searched topics",
+    "count": "{count} results for “{term}”",
+    "emptyTitle": "Nothing found",
+    "emptyDesc": "Try another term or browse the categories."
+  },
+  "archive": {
+    "title": "Archive",
+    "subtitle": "All {count} published pieces, newest first.",
+    "filterByTag": "Filter by topic",
+    "emptyTitle": "Nothing on that topic",
+    "emptyDesc": "Pick another topic or go back to all of them."
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "A publication about how software actually gets built",
+    "p1": "Logbook has been running since 2019 to cover what happens between a technical decision and its result: what was tried, what broke and what stayed. No rewritten launch announcements.",
+    "p2": "Four people in the newsroom, no advertorials and no sponsored posts. The publication runs on voluntary reader subscriptions.",
+    "stats": {
+      "posts": "Published pieces",
+      "views": "Total reads",
+      "subscribers": "Newsletter subscribers",
+      "authors": "People in the newsroom"
+    },
+    "principlesTitle": "How we report",
+    "principles": {
+      "p1": {
+        "title": "Primary source",
+        "desc": "We talk to the people who made the call, not to people who read about it."
+      },
+      "p2": {
+        "title": "Verified numbers",
+        "desc": "Every figure we publish has a cited source and a measurement date."
+      },
+      "p3": {
+        "title": "Visible corrections",
+        "desc": "A fixed error appears at the end of the piece, with the date and what changed."
+      },
+      "p4": {
+        "title": "No sponsored coverage",
+        "desc": "Advertisers do not influence what gets published."
+      }
+    },
+    "teamTitle": "The newsroom",
+    "pitchTitle": "Want to pitch a story?",
+    "pitchDesc": "We take story and column pitches. Tell us the case, what happened and what can be verified.",
+    "pitchCta": "Send a pitch"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Talk to the newsroom",
+    "subtitle": "We answer within two business days. For corrections, use the newsroom address.",
+    "channels": {
+      "newsroom": "Newsroom",
+      "press": "Press",
+      "ads": "Partnerships",
+      "hours": "Opening hours"
+    },
+    "subjects": {
+      "pauta": "Story pitch",
+      "correcao": "Correction",
+      "parceria": "Partnership",
+      "outro": "Something else"
+    },
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "subjectPlaceholder": "Select",
+      "message": "Message",
+      "messagePlaceholder": "Tell us the case with as much detail as you can.",
+      "submit": "Send message"
+    },
+    "success": "Message sent. Thank you.",
+    "correctionsTitle": "Corrections policy",
+    "correctionsDesc": "We fix any factual error and log the change at the end of the piece, with the date."
+  },
+  "comments": {
+    "title": "Comments ({count})",
+    "empty": "No comments yet. Be the first to write one.",
+    "leaveOne": "Leave a comment",
+    "replyingTo": "Replying to a comment",
+    "reply": "Reply",
+    "cancelReply": "Cancel reply",
+    "name": "Your name",
+    "email": "Your email",
+    "placeholder": "Write your comment",
+    "send": "Send comment",
+    "moderationNote": "Comments are moderated before they appear.",
+    "submitted": "Comment sent for moderation",
+    "adminTitle": "Comments",
+    "adminSubtitle": "{count} waiting for moderation.",
+    "searchPlaceholder": "Search by author, email or text",
+    "onPost": "On post",
+    "isReply": "Is a reply",
+    "approve": "Approve",
+    "reject": "Reject",
+    "markSpam": "Mark as spam",
+    "approved": "Comment approved",
+    "rejected": "Comment rejected",
+    "markedSpam": "Comment marked as spam",
+    "removed": "Comment removed",
+    "emptyAdminTitle": "Nothing in this queue",
+    "emptyAdminDesc": "No comments match this filter."
+  },
+  "dashboard": {
+    "title": "Overview",
+    "subtitle": "How the publication is doing this month.",
+    "newPost": "New post",
+    "kpi": {
+      "views": "Total reads",
+      "viewsHint": "Across every piece",
+      "posts": "Published this month",
+      "postsHint": "{count} drafts in the queue",
+      "pending": "Pending comments",
+      "pendingHint": "Waiting for moderation",
+      "subscribers": "Subscribers",
+      "subscribersHint": "Weekly newsletter"
+    },
+    "charts": {
+      "views": "Reads per month",
+      "viewsSeries": "Reads",
+      "subscribers": "Subscribers per month",
+      "subscribersSeries": "Subscribers",
+      "lastMonths": "Last {count} months"
+    },
+    "mostRead": "Most read",
+    "scheduled": "Scheduled",
+    "noScheduled": "No scheduled post.",
+    "moderation": "Moderation queue",
+    "noPending": "No comment is waiting."
+  },
+  "posts": {
+    "title": "Posts",
+    "subtitle": "Everything the newsroom wrote, published or not.",
+    "new": "New post",
+    "searchPlaceholder": "Search by title or content",
+    "count": "{count} posts",
+    "allStatuses": "All statuses",
+    "allCategories": "All categories",
+    "allAuthors": "All authors",
+    "columns": {
+      "title": "Title",
+      "category": "Category",
+      "author": "Author",
+      "date": "Date",
+      "views": "Reads"
+    },
+    "togglePublish": "Publish or unpublish",
+    "toggleFeatured": "Mark as featured",
+    "published": "Post published",
+    "unpublished": "Post moved back to draft",
+    "featuredToggled": "Featured updated",
+    "removed": "Post removed",
+    "emptyTitle": "No posts",
+    "emptyDesc": "Adjust the filters or write the first piece."
+  },
+  "editor": {
+    "newTitle": "New post",
+    "editTitle": "Edit post",
+    "newSubtitle": "Not published yet",
+    "untitled": "Untitled post",
+    "unsaved": "Unsaved",
+    "publish": "Publish",
+    "saved": "Post saved",
+    "created": "Post created",
+    "readingEstimate": "Estimate: {count} min read",
+    "charCount": "{count} of {max} characters",
+    "serpPreview": "How it looks in search",
+    "addBlock": "Add block",
+    "addListItem": "Add item",
+    "listItem": "List item",
+    "imageUrl": "Image URL",
+    "imageCaption": "Caption",
+    "headingText": "Heading text",
+    "quoteSource": "Quote source",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "tabs": {
+      "content": "Content",
+      "settings": "Publishing",
+      "seo": "SEO",
+      "preview": "Preview"
+    },
+    "blocks": {
+      "paragraph": "Paragraph",
+      "heading": "Heading",
+      "quote": "Quote",
+      "list": "List",
+      "image": "Image",
+      "code": "Code"
+    },
+    "placeholders": {
+      "paragraph": "Write the paragraph",
+      "quote": "Write the quote",
+      "code": "Paste the code"
+    },
+    "fields": {
+      "title": "Title",
+      "titlePlaceholder": "A title that says what happened",
+      "slug": "Address (slug)",
+      "excerpt": "Excerpt",
+      "excerptPlaceholder": "Two lines that make someone want to read.",
+      "body": "Body",
+      "category": "Category",
+      "author": "Author",
+      "cover": "Cover image",
+      "tags": "Topics",
+      "tagsPlaceholder": "Type and press Enter",
+      "status": "Status",
+      "publishedAt": "Publish date",
+      "featured": "Feature on the homepage",
+      "seoTitle": "Search title",
+      "seoDescription": "Search description",
+      "seoKeywords": "Keywords"
+    }
+  },
+  "categories": {
+    "title": "Categories",
+    "subtitle": "How the pieces are organised on the site.",
+    "new": "New category",
+    "newTitle": "New category",
+    "editTitle": "Edit category",
+    "created": "Category created",
+    "updated": "Category updated",
+    "removed": "Category removed",
+    "cannotRemove": "There are still pieces in this category",
+    "form": {
+      "name": "Name",
+      "description": "Description",
+      "color": "Colour"
+    }
+  },
+  "media": {
+    "title": "Media library",
+    "subtitle": "Images, video and files used in the pieces.",
+    "upload": "Upload file",
+    "uploaded": "File uploaded",
+    "copyUrl": "Copy URL",
+    "copied": "URL copied",
+    "removed": "File removed",
+    "searchPlaceholder": "Search by name",
+    "emptyTitle": "Nothing in the library",
+    "emptyDesc": "Upload the first file to use in a piece.",
+    "kinds": {
+      "image": "Images",
+      "video": "Video",
+      "file": "Files"
+    },
+    "fields": {
+      "name": "Name",
+      "dimensions": "Dimensions",
+      "size": "Size",
+      "uploadedAt": "Uploaded"
+    }
+  },
+  "authors": {
+    "title": "Authors",
+    "subtitle": "Who writes for the publication.",
+    "new": "New author",
+    "newTitle": "New author",
+    "editTitle": "Edit author",
+    "created": "Author created",
+    "updated": "Author updated",
+    "removed": "Author removed",
+    "cannotRemove": "This author has published pieces",
+    "posts": "Pieces",
+    "views": "Reads",
+    "viewPublic": "View public page",
+    "form": {
+      "name": "Name",
+      "role": "Role",
+      "bio": "Bio",
+      "links": "Links",
+      "linksHint": "One per line, in the format Label{'|'}URL"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Adjust your profile, the publication and the preferences.",
+    "tabs": {
+      "profile": "Profile",
+      "publication": "Publication",
+      "notifications": "Notifications"
+    },
+    "profile": {
+      "title": "Profile details",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "saved": "Profile updated"
+    },
+    "publication": {
+      "title": "Publication details",
+      "name": "Publication name",
+      "cnpj": "Tax ID",
+      "phone": "Phone",
+      "address": "Address",
+      "saved": "Publication updated"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "newComment": "Notify me about new comments",
+      "newCommentDesc": "Get a notice when someone comments on a piece.",
+      "scheduledPublished": "Scheduled post published",
+      "scheduledPublishedDesc": "Notice when a scheduled post goes live.",
+      "weeklyReport": "Weekly report",
+      "weeklyReportDesc": "A reads and subscribers summary every Monday."
+    },
+    "saved": "Preference saved"
+  },
+  "landing": {
+    "footer": {
+      "tagline": "A publication about how software actually gets built. No advertorials, no sponsored posts.",
+      "rights": "All rights reserved.",
+      "docs": "Archive",
+      "help": "Help",
+      "privacy": "Privacy"
+    }
+  },
+  "cookie": {
+    "title": "We use cookies",
+    "desc": "We use cookies to improve your experience.",
+    "policy": "Privacy policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you are looking for does not exist or has moved.",
+    "back": "Back to the dashboard",
+    "home": "Go to the homepage"
+  }
+}
